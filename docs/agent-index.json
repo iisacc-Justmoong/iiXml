@@ -13,21 +13,21 @@
     {
       "document_id": "urn:iisacc:document:cdbe9be5098991f7930f581a92f1f70a5a979ed0d907b4edbe42e419987de16b",
       "source": "AGENT.md",
-      "agent_json": "docs/entrypoints/AGENT.agent.json",
+      "agent_json": "docs/Entrypoints/AGENT.agent.json",
       "source_sha256": "ded9f67f6b132bfbcafac4e5339ed4fec503707a83c246c66b56704416e7d097",
       "role": "instructions"
     },
     {
       "document_id": "urn:iisacc:document:b30bd0a9b72544b6ffdb225ef2d01916ffda457c9e6fd8fd22c1117fb706ad81",
       "source": "AGENTS.md",
-      "agent_json": "docs/entrypoints/AGENTS.agent.json",
+      "agent_json": "docs/Entrypoints/AGENTS.agent.json",
       "source_sha256": "826aa4109dd5d4515b8ef7be1f56e318ea80fe241e66ddaed44d320befbefe2a",
       "role": "compatibility"
     },
     {
       "document_id": "urn:iisacc:document:07d3531473c7fefa9647754aacac0a435579957780dce64d75dfb7adb2de1d38",
       "source": "README.md",
-      "agent_json": "docs/entrypoints/README.agent.json",
+      "agent_json": "docs/Entrypoints/README.agent.json",
       "source_sha256": "1f0c57bb21c51a0827ddc86d5e99ca38220558eca58e87d1f2fbcf32d0f3ef30",
       "role": "overview"
     },
@@ -56,7 +56,7 @@
       "document_id": "urn:iisacc:document:07961f208f24a1cc90451c6ef08ae9999a4452dfbcc0674d1806fbe2987a8f06",
       "source": "docs/HtmlBlock/README.md",
       "agent_json": "docs/HtmlBlock/README.agent.json",
-      "source_sha256": "755d25e978d2b68403950557083f018a9a8bdca1070c99d04e43bb509958792d",
+      "source_sha256": "2e0dce068bb7768990c1e101d0e69846b40971bbe6e53b3089c9c4ab6766983e",
       "role": "overview"
     },
     {
@@ -105,7 +105,7 @@
       "document_id": "urn:iisacc:document:93c4f5a78a0b5536205dbd1a6acaebd9bf7d516ce21261d0624302a7a9ccba2b",
       "source": "docs/HtmlBlock/documentation-structure.md",
       "agent_json": "docs/HtmlBlock/documentation-structure.agent.json",
-      "source_sha256": "70afc1c79a8550cb5194aeeef3bd144cf0d3a7321ee40703c9df6189ba171c1a",
+      "source_sha256": "2fcf36e464468f53bb932b0b70731f3033435366436e97415c4831e7559c848a",
       "role": "guide"
     },
     {
@@ -175,7 +175,7 @@
       "document_id": "urn:iisacc:document:39d535c95d899ef7544fae170e907cc8cce6c6ce09df7553a7001d4b4d78695c",
       "source": "docs/README.md",
       "agent_json": "docs/README.generated.agent.json",
-      "source_sha256": "07ee728a61e6f936dc602dcebf46486740200a40f751595dae51f0c164b789be",
+      "source_sha256": "3078dc672040a64e04557f0199f7ed80d939f341cc97079bf1428b94c29b8233",
       "role": "overview"
     },
     {
@@ -217,7 +217,7 @@
       "document_id": "urn:iisacc:document:6fafd0202d3e8a4409238f09208ac76720cbb2a22d531fc63b6fd063f11852ed",
       "source": "docs/documentation-structure.md",
       "agent_json": "docs/documentation-structure.generated.agent.json",
-      "source_sha256": "1cfb62de79fed1604b31f7fa9d26fb697ad95b380f5cfcca5227d224c637a41d",
+      "source_sha256": "f4348777f95229836b76e308ec7b42a3604a603dcbbfdce73497414db7eec6db",
       "role": "guide"
     },
     {

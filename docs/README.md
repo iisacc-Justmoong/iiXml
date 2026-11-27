@@ -5,46 +5,44 @@
 
 Markdown is the maintained human source. Agent JSON is a structured, source-traceable projection.
 
-| Document | Agent JSON |
-| --- | --- |
-| [`AGENT.md`](../AGENT.md) | [JSON](entrypoints/AGENT.agent.json) |
-| [`AGENTS.md`](../AGENTS.md) | [JSON](entrypoints/AGENTS.agent.json) |
-| [`README.md`](../README.md) | [JSON](entrypoints/README.agent.json) |
-| [`docs/DynamicLinking.md`](DynamicLinking.md) | [JSON](DynamicLinking.agent.json) |
-| [`docs/HtmlBlock/ModuleOverview.md`](HtmlBlock/ModuleOverview.md) | [JSON](HtmlBlock/ModuleOverview.agent.json) |
-| [`docs/HtmlBlock/PERFORMANCE.md`](HtmlBlock/PERFORMANCE.md) | [JSON](HtmlBlock/PERFORMANCE.agent.json) |
-| [`docs/HtmlBlock/README.md`](HtmlBlock/README.md) | [JSON](HtmlBlock/README.agent.json) |
-| [`docs/HtmlBlock/WindowsBuildAndRun.md`](HtmlBlock/WindowsBuildAndRun.md) | [JSON](HtmlBlock/WindowsBuildAndRun.agent.json) |
-| [`docs/HtmlBlock/block_html_serializer.md`](HtmlBlock/block_html_serializer.md) | [JSON](HtmlBlock/block_html_serializer.agent.json) |
-| [`docs/HtmlBlock/block_range_tracker.md`](HtmlBlock/block_range_tracker.md) | [JSON](HtmlBlock/block_range_tracker.agent.json) |
-| [`docs/HtmlBlock/combine_block.md`](HtmlBlock/combine_block.md) | [JSON](HtmlBlock/combine_block.agent.json) |
-| [`docs/HtmlBlock/delete_block.md`](HtmlBlock/delete_block.md) | [JSON](HtmlBlock/delete_block.agent.json) |
-| [`docs/HtmlBlock/divide_block.md`](HtmlBlock/divide_block.md) | [JSON](HtmlBlock/divide_block.agent.json) |
-| [`docs/HtmlBlock/documentation-structure.md`](HtmlBlock/documentation-structure.md) | [JSON](HtmlBlock/documentation-structure.agent.json) |
-| [`docs/HtmlBlock/examples.md`](HtmlBlock/examples.md) | [JSON](HtmlBlock/examples.agent.json) |
-| [`docs/HtmlBlock/flatten_block.md`](HtmlBlock/flatten_block.md) | [JSON](HtmlBlock/flatten_block.agent.json) |
-| [`docs/HtmlBlock/get_html.md`](HtmlBlock/get_html.md) | [JSON](HtmlBlock/get_html.agent.json) |
-| [`docs/HtmlBlock/get_tag_info.md`](HtmlBlock/get_tag_info.md) | [JSON](HtmlBlock/get_tag_info.agent.json) |
-| [`docs/HtmlBlock/iixml_to_html.md`](HtmlBlock/iixml_to_html.md) | [JSON](HtmlBlock/iixml_to_html.agent.json) |
-| [`docs/HtmlBlock/install.md`](HtmlBlock/install.md) | [JSON](HtmlBlock/install.agent.json) |
-| [`docs/HtmlBlockIntegration.md`](HtmlBlockIntegration.md) | [JSON](HtmlBlockIntegration.agent.json) |
-| [`docs/Markup.md`](Markup.md) | [JSON](Markup.agent.json) |
-| [`docs/Matrix.md`](Matrix.md) | [JSON](Matrix.agent.json) |
-| [`docs/SourceLayout.md`](SourceLayout.md) | [JSON](SourceLayout.agent.json) |
-| [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md) | [JSON](WindowsBuildAndRun.generated.agent.json) |
-| [`docs/closed_tag.md`](closed_tag.md) | [JSON](closed_tag.generated.agent.json) |
-| [`docs/debug_logging.md`](debug_logging.md) | [JSON](debug_logging.generated.agent.json) |
-| [`docs/doctype.md`](doctype.md) | [JSON](doctype.generated.agent.json) |
-| [`docs/documentation-structure.md`](documentation-structure.md) | [JSON](documentation-structure.generated.agent.json) |
-| [`docs/file_parser.md`](file_parser.md) | [JSON](file_parser.generated.agent.json) |
-| [`docs/get_file.md`](get_file.md) | [JSON](get_file.generated.agent.json) |
-| [`docs/get_string_token.md`](get_string_token.md) | [JSON](get_string_token.generated.agent.json) |
-| [`docs/inline_properties.md`](inline_properties.md) | [JSON](inline_properties.generated.agent.json) |
-| [`docs/inline_tag_mutation.md`](inline_tag_mutation.md) | [JSON](inline_tag_mutation.generated.agent.json) |
-| [`docs/input_validator.md`](input_validator.md) | [JSON](input_validator.generated.agent.json) |
-| [`docs/install.md`](install.md) | [JSON](install.generated.agent.json) |
-| [`docs/native.md`](native.md) | [JSON](native.generated.agent.json) |
-| [`docs/open_tag.md`](open_tag.md) | [JSON](open_tag.generated.agent.json) |
-| [`docs/parser.md`](parser.md) | [JSON](parser.generated.agent.json) |
-| [`docs/qt_object_api.md`](qt_object_api.md) | [JSON](qt_object_api.generated.agent.json) |
+- Document: [`AGENT.md`](../AGENT.md); Agent JSON: [JSON](Entrypoints/AGENT.agent.json)
+- Document: [`AGENTS.md`](../AGENTS.md); Agent JSON: [JSON](Entrypoints/AGENTS.agent.json)
+- Document: [`README.md`](../README.md); Agent JSON: [JSON](Entrypoints/README.agent.json)
+- Document: [`docs/DynamicLinking.md`](DynamicLinking.md); Agent JSON: [JSON](DynamicLinking.agent.json)
+- Document: [`docs/HtmlBlock/ModuleOverview.md`](HtmlBlock/ModuleOverview.md); Agent JSON: [JSON](HtmlBlock/ModuleOverview.agent.json)
+- Document: [`docs/HtmlBlock/PERFORMANCE.md`](HtmlBlock/PERFORMANCE.md); Agent JSON: [JSON](HtmlBlock/PERFORMANCE.agent.json)
+- Document: [`docs/HtmlBlock/README.md`](HtmlBlock/README.md); Agent JSON: [JSON](HtmlBlock/README.agent.json)
+- Document: [`docs/HtmlBlock/WindowsBuildAndRun.md`](HtmlBlock/WindowsBuildAndRun.md); Agent JSON: [JSON](HtmlBlock/WindowsBuildAndRun.agent.json)
+- Document: [`docs/HtmlBlock/block_html_serializer.md`](HtmlBlock/block_html_serializer.md); Agent JSON: [JSON](HtmlBlock/block_html_serializer.agent.json)
+- Document: [`docs/HtmlBlock/block_range_tracker.md`](HtmlBlock/block_range_tracker.md); Agent JSON: [JSON](HtmlBlock/block_range_tracker.agent.json)
+- Document: [`docs/HtmlBlock/combine_block.md`](HtmlBlock/combine_block.md); Agent JSON: [JSON](HtmlBlock/combine_block.agent.json)
+- Document: [`docs/HtmlBlock/delete_block.md`](HtmlBlock/delete_block.md); Agent JSON: [JSON](HtmlBlock/delete_block.agent.json)
+- Document: [`docs/HtmlBlock/divide_block.md`](HtmlBlock/divide_block.md); Agent JSON: [JSON](HtmlBlock/divide_block.agent.json)
+- Document: [`docs/HtmlBlock/documentation-structure.md`](HtmlBlock/documentation-structure.md); Agent JSON: [JSON](HtmlBlock/documentation-structure.agent.json)
+- Document: [`docs/HtmlBlock/examples.md`](HtmlBlock/examples.md); Agent JSON: [JSON](HtmlBlock/examples.agent.json)
+- Document: [`docs/HtmlBlock/flatten_block.md`](HtmlBlock/flatten_block.md); Agent JSON: [JSON](HtmlBlock/flatten_block.agent.json)
+- Document: [`docs/HtmlBlock/get_html.md`](HtmlBlock/get_html.md); Agent JSON: [JSON](HtmlBlock/get_html.agent.json)
+- Document: [`docs/HtmlBlock/get_tag_info.md`](HtmlBlock/get_tag_info.md); Agent JSON: [JSON](HtmlBlock/get_tag_info.agent.json)
+- Document: [`docs/HtmlBlock/iixml_to_html.md`](HtmlBlock/iixml_to_html.md); Agent JSON: [JSON](HtmlBlock/iixml_to_html.agent.json)
+- Document: [`docs/HtmlBlock/install.md`](HtmlBlock/install.md); Agent JSON: [JSON](HtmlBlock/install.agent.json)
+- Document: [`docs/HtmlBlockIntegration.md`](HtmlBlockIntegration.md); Agent JSON: [JSON](HtmlBlockIntegration.agent.json)
+- Document: [`docs/Markup.md`](Markup.md); Agent JSON: [JSON](Markup.agent.json)
+- Document: [`docs/Matrix.md`](Matrix.md); Agent JSON: [JSON](Matrix.agent.json)
+- Document: [`docs/SourceLayout.md`](SourceLayout.md); Agent JSON: [JSON](SourceLayout.agent.json)
+- Document: [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md); Agent JSON: [JSON](WindowsBuildAndRun.generated.agent.json)
+- Document: [`docs/closed_tag.md`](closed_tag.md); Agent JSON: [JSON](closed_tag.generated.agent.json)
+- Document: [`docs/debug_logging.md`](debug_logging.md); Agent JSON: [JSON](debug_logging.generated.agent.json)
+- Document: [`docs/doctype.md`](doctype.md); Agent JSON: [JSON](doctype.generated.agent.json)
+- Document: [`docs/documentation-structure.md`](documentation-structure.md); Agent JSON: [JSON](documentation-structure.generated.agent.json)
+- Document: [`docs/file_parser.md`](file_parser.md); Agent JSON: [JSON](file_parser.generated.agent.json)
+- Document: [`docs/get_file.md`](get_file.md); Agent JSON: [JSON](get_file.generated.agent.json)
+- Document: [`docs/get_string_token.md`](get_string_token.md); Agent JSON: [JSON](get_string_token.generated.agent.json)
+- Document: [`docs/inline_properties.md`](inline_properties.md); Agent JSON: [JSON](inline_properties.generated.agent.json)
+- Document: [`docs/inline_tag_mutation.md`](inline_tag_mutation.md); Agent JSON: [JSON](inline_tag_mutation.generated.agent.json)
+- Document: [`docs/input_validator.md`](input_validator.md); Agent JSON: [JSON](input_validator.generated.agent.json)
+- Document: [`docs/install.md`](install.md); Agent JSON: [JSON](install.generated.agent.json)
+- Document: [`docs/native.md`](native.md); Agent JSON: [JSON](native.generated.agent.json)
+- Document: [`docs/open_tag.md`](open_tag.md); Agent JSON: [JSON](open_tag.generated.agent.json)
+- Document: [`docs/parser.md`](parser.md); Agent JSON: [JSON](parser.generated.agent.json)
+- Document: [`docs/qt_object_api.md`](qt_object_api.md); Agent JSON: [JSON](qt_object_api.generated.agent.json)
 <!-- workspace-docs:document-map:end -->
