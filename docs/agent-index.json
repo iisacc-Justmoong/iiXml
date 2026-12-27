@@ -21,7 +21,7 @@
       "document_id": "urn:iisacc:document:b30bd0a9b72544b6ffdb225ef2d01916ffda457c9e6fd8fd22c1117fb706ad81",
       "source": "AGENTS.md",
       "agent_json": "docs/Entrypoints/AGENTS.agent.json",
-      "source_sha256": "826aa4109dd5d4515b8ef7be1f56e318ea80fe241e66ddaed44d320befbefe2a",
+      "source_sha256": "ded9f67f6b132bfbcafac4e5339ed4fec503707a83c246c66b56704416e7d097",
       "role": "compatibility"
     },
     {
@@ -189,7 +189,7 @@
       "document_id": "urn:iisacc:document:8fb52fcdc6ce0169728e04baea38c2c6f7fc6026e4168209c7e3a0d5d319c928",
       "source": "docs/WindowsBuildAndRun.md",
       "agent_json": "docs/WindowsBuildAndRun.generated.agent.json",
-      "source_sha256": "b12b90a304dc0b5ffcae36769df1832a0ca4e07886eff193a61575a17a0c7ef2",
+      "source_sha256": "55973efb95061bcc1b807613a7b1d271ae9c3b942d5a0fd0a3f2c712bd4cd0bb",
       "role": "guide"
     },
     {
@@ -306,7 +306,7 @@
     "source_authority": "markdown"
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true

@@ -12,7 +12,8 @@ function(run_checked)
     endif()
 endfunction()
 run_checked("${CMAKE_COMMAND}" --install "${IIXML_BINARY}" --prefix "${_prefix}")
-foreach(_file IN ITEMS share/licenses/iiXml/LICENSE share/iiXml/docs/HtmlBlockIntegration.md
+foreach(_file IN ITEMS share/licenses/iiXml/LICENSE share/iiXml/AGENT.md share/iiXml/AGENTS.md
+        share/iiXml/docs/HtmlBlockIntegration.md
         share/iiXml/docs/HtmlBlockIntegration.agent.json share/iiXml/docs/HtmlBlock/install.md)
     if(NOT EXISTS "${_prefix}/${_file}")
         message(FATAL_ERROR "Integrated license or documentation missing: ${_file}")
