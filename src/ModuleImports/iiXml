@@ -2,13 +2,7 @@
 
 // C++ public entry for iiXml; the linked components select the API.
 
-#if defined(IISDK_IMPORT_IIXML_HTML)
-#include <iiHtmlBlock.h>
-#endif
 
-#if defined(IISDK_IMPORT_IIXML_LEGACY)
-#include <iiXml.h>
-#endif
 
 #if defined(IISDK_IMPORT_IIXML_MARKUP)
 #include <iiXml/Markup/GetTagInfo.h>

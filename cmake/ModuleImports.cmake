@@ -3,9 +3,7 @@
 function(_iisdk_iixml_module_imports)
     set(_root "${CMAKE_CURRENT_FUNCTION_LIST_DIR}/../src/ModuleImports")
     set(_entries
-        "iiXml|IISDK_IMPORT_IIXML_LEGACY"
-        "iiXmlHtmlBlock|IISDK_IMPORT_IIXML_HTML"
-        "iiXmlNative|IISDK_IMPORT_IIXML_NATIVE"
+        "iiXml|IISDK_IMPORT_IIXML_NATIVE"
         "iiXmlMarkup|IISDK_IMPORT_IIXML_MARKUP"
         "iiXmlMatrixC|IISDK_IMPORT_IIXML_MATRIXC")
     set(_includedir "${CMAKE_INSTALL_INCLUDEDIR}")
